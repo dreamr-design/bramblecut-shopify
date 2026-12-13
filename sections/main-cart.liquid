@@ -1,0 +1,68 @@
+<section class="shop" aria-labelledby="cart-title">
+  <div class="wrap">
+    <div class="shop-head">
+      <h1 id="cart-title">{{ 'shop.cart.title' | t }}</h1>
+    </div>
+
+    {%- if cart == empty -%}
+      <p>{{ 'shop.cart.empty' | t }}</p>
+      <p><a class="btn" href="{{ routes.all_products_collection_url }}">{{ 'shop.continue' | t }}</a></p>
+    {%- else -%}
+      {%- form 'cart', cart, class: 'shop-cart' -%}
+        {{ form.errors | default_errors }}
+        <ul class="shop-cart__lines">
+          {%- for item in cart.items -%}
+            <li class="shop-line">
+              {%- if item.image -%}
+                {{ item.image | image_url: width: 240 | image_tag: loading: 'lazy', class: 'shop-line__image' }}
+              {%- endif -%}
+              <div class="shop-line__body">
+                <h2 class="shop-line__name"><a href="{{ item.url }}">{{ item.product.title | escape }}</a></h2>
+                {%- unless item.product.has_only_default_variant -%}
+                  <p>{{ item.variant.title | escape }}</p>
+                {%- endunless -%}
+                {%- for property in item.properties -%}
+                  {%- unless property.last == blank -%}
+                    <p>{{ property.first | escape }}: {{ property.last | escape }}</p>
+                  {%- endunless -%}
+                {%- endfor -%}
+                {%- for discount in item.line_level_discount_allocations -%}
+                  <p>{{ discount.discount_application.title | escape }}: -{{ discount.amount | money }}</p>
+                {%- endfor -%}
+                <div class="shop-field shop-field--short">
+                  <label for="quantity-{{ item.index }}">{{ 'shop.product.quantity' | t }}<span class="shop-hidden">, {{ item.title | escape }}</span></label>
+                  <input id="quantity-{{ item.index }}" type="number" name="updates[]" min="0" value="{{ item.quantity }}">
+                </div>
+                <p><a href="{{ item.url_to_remove }}">{{ 'shop.cart.remove' | t }}<span class="shop-hidden">, {{ item.title | escape }}</span></a></p>
+              </div>
+              <p class="shop-price">{{ item.final_line_price | money }}</p>
+            </li>
+          {%- endfor -%}
+        </ul>
+
+        <div class="shop-cart__total">
+          <div class="shop-field">
+            <label for="cart-note">{{ 'shop.cart.note' | t }}</label>
+            <textarea id="cart-note" name="note" rows="3">{{ cart.note | escape }}</textarea>
+          </div>
+          {%- for discount in cart.cart_level_discount_applications -%}
+            <p>{{ discount.title | escape }}: -{{ discount.total_allocated_amount | money }}</p>
+          {%- endfor -%}
+          <p class="shop-price">{{ 'shop.cart.subtotal' | t }} {{ cart.total_price | money_with_currency }}</p>
+          <p>{{ 'shop.cart.taxes' | t }}</p>
+          <button class="btn" type="submit" name="checkout">{{ 'shop.cart.checkout' | t }}</button>
+          <button class="shop-plain" type="submit" name="update">{{ 'shop.cart.update' | t }}</button>
+        </div>
+      {%- endform -%}
+    {%- endif -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Cart",
+  "settings": [],
+  "enabled_on": { "templates": ["cart"] },
+  "presets": [{ "name": "Cart" }]
+}
+{% endschema %}

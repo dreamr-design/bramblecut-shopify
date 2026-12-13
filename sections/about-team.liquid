@@ -1,0 +1,140 @@
+<section class="section" aria-labelledby="team-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker">{{ section.settings.text }}</p>
+            <h2 id="team-title">{{ section.settings.heading }}</h2>
+          </div>
+          <p>{{ section.settings.text_2 }}</p>
+        </div>
+        <div class="team">
+          <article class="person"><div class="avatar" aria-hidden="true">ML<img src="{{ 'img-veg-tomato.svg' | asset_url }}" alt="" width="46" height="46"></div><h3>{{ section.settings.heading_2 }}</h3><p class="person__role">{{ section.settings.text_3 }}</p><p>{{ section.settings.text_4 }}</p></article>
+          <article class="person"><div class="avatar" aria-hidden="true">TR<img src="{{ 'img-veg-carrot.svg' | asset_url }}" alt="" width="46" height="46"></div><h3>{{ section.settings.heading_3 }}</h3><p class="person__role">{{ section.settings.text_5 }}</p><p>{{ section.settings.text_6 }}</p></article>
+          <article class="person"><div class="avatar" aria-hidden="true">JH<img src="{{ 'img-veg-radish.svg' | asset_url }}" alt="" width="46" height="46"></div><h3>{{ section.settings.heading_4 }}</h3><p class="person__role">{{ section.settings.text_7 }}</p><p>{{ section.settings.text_8 }}</p></article>
+          <article class="person"><div class="avatar" aria-hidden="true">DA<img src="{{ 'img-veg-squash.svg' | asset_url }}" alt="" width="46" height="46"></div><h3>{{ section.settings.heading_5 }}</h3><p class="person__role">{{ section.settings.text_9 }}</p><p>{{ section.settings.text_10 }}</p></article>
+          <article class="person"><div class="avatar" aria-hidden="true">RB<img src="{{ 'img-veg-kale.svg' | asset_url }}" alt="" width="46" height="46"></div><h3>{{ section.settings.heading_6 }}</h3><p class="person__role">{{ section.settings.text_11 }}</p><p>{{ section.settings.text_12 }}</p></article>
+        </div>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "The crew in the rows",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Who grows it"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "The crew in the rows"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Five people farm Bramblecut year round, with a dozen seasonal hands and a Saturday volunteer crew that has not missed a harvest in six years."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "Mae Lindqvist"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Co-owner · Grower"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "Plans the crop calendar at the kitchen table every January, and has an opinion about every tomato ever bred."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "Tomás Rivera"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "Co-owner · Soil and machines"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_6",
+      "label": "Text 6",
+      "default": "Keeps a 1958 tractor running on hope and baling twine, and runs our cover crop trials."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_4",
+      "label": "Heading 4",
+      "default": "Juniper Hale"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_7",
+      "label": "Text 7",
+      "default": "CSA and farm stand"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_8",
+      "label": "Text 8",
+      "default": "Packs the crates, writes the Wednesday email, and knows every member by their pickup day."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_5",
+      "label": "Heading 5",
+      "default": "Dev Anand"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_9",
+      "label": "Text 9",
+      "default": "Chef · Farm dinners"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_10",
+      "label": "Text 10",
+      "default": "Cooked on Chicago lines for ten years before trading them for a field kitchen and one long table."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_6",
+      "label": "Heading 6",
+      "default": "Rosa Beltrán"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_11",
+      "label": "Text 11",
+      "default": "Field crew lead"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_12",
+      "label": "Text 12",
+      "default": "Six seasons here. Transplants a flat of kale faster than anyone in Vernon County."
+    }
+  ],
+  "presets": [
+    {
+      "name": "The crew in the rows",
+      "category": "About the farm"
+    }
+  ]
+}
+{% endschema %}

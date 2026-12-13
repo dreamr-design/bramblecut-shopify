@@ -1,0 +1,56 @@
+{% paginate blog.articles by 6 %}
+<section class="section band" aria-label="Latest farm notes">
+      <div class="wrap">
+        <div class="post-list">
+          {% for article in blog.articles %}
+            <article class="post-card">
+              <div class="packet">
+                <div class="packet__top"><span>Farm note</span><span class="reg" aria-hidden="true"></span></div>
+                <div class="packet__art"><img src="{% if article.image %}{{ article.image | image_url: width: 1200 }}{% else %}{{ 'img-veg-garlic.svg' | asset_url }}{% endif %}" alt="{% if article.image %}{{ article.image.alt | escape }}{% else %}A head of garlic with red-streaked cloves, a cut green stem and short roots{% endif %}" width="200" height="200" loading="lazy"></div>
+                <h2 class="packet__name"><a href="{{ article.url }}">{{ article.title | escape }}</a></h2>
+                <p class="post-card__excerpt">{{ article.excerpt_or_content | strip_html | truncate: 200 | escape }}</p>
+                <p class="post-card__by"><span>Bramblecut Farm</span><span class="post-date">{{ article.published_at | date: '%B %-d, %Y' }}</span></p>
+                <div class="packet__ink" aria-hidden="true"><i></i><i></i><i></i></div>
+              </div>
+            </article>
+          {% endfor %}
+        </div>
+
+        <nav class="pagination" aria-label="Blog pages">
+          {% if paginate.previous %}<a class="pagination__step" href="{{ paginate.previous.url }}">{{ section.settings.link }}</a>{% endif %}
+          {% if paginate.next %}<a class="pagination__step" href="{{ paginate.next.url }}">{{ section.settings.link_2 }}</a>{% endif %}
+        </nav>
+      </div>
+    </section>
+{% endpaginate %}
+
+{% schema %}
+{
+  "name": "Latest farm notes",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "link",
+      "label": "Link",
+      "default": "&larr; Newer notes"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "link_2",
+      "label": "Link 2",
+      "default": "Older notes &rarr;"
+    }
+  ],
+  "enabled_on": {
+    "templates": [
+      "blog"
+    ]
+  },
+  "presets": [
+    {
+      "name": "Latest farm notes",
+      "category": "Farm notes"
+    }
+  ]
+}
+{% endschema %}

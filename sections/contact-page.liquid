@@ -1,0 +1,48 @@
+<section class="page-hero" aria-labelledby="page-title">
+      <div class="wrap">
+        <div>
+          <p class="kicker">{{ section.settings.text }}</p>
+          <h1 id="page-title">{{ section.settings.heading }}</h1>
+          <p class="lede">{{ section.settings.text_2 }}</p>
+        </div>
+        <p class="stamp stamp--round">{{ section.settings.text_3 }}</p>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Drop us a line. We...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Write to the farm · We read every letter"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Drop us a line. We answer after chores."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "A question about a share, a seat at a farm dinner, a tour for your class or a case of seconds for canning: send it here. Juniper reads the inbox every evening once the crates are washed."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Replies in<strong>1 day</strong>2 in August"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Drop us a line. We...",
+      "category": "Write to the farm"
+    }
+  ]
+}
+{% endschema %}

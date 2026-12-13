@@ -1,0 +1,8 @@
+{%- doc -%}
+  The store search field, holding the words last searched for
+{%- enddoc -%}
+<form class="shop-search" action="{{ routes.search_url }}" method="get" role="search">
+  <label for="store-search">{{ 'shop.search.label' | t }}</label>
+  <input id="store-search" type="search" name="q" value="{{ search.terms | escape }}">
+  <button class="btn" type="submit">{{ 'shop.search.submit' | t }}</button>
+</form>

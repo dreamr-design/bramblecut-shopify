@@ -1,0 +1,82 @@
+<section class="section band" id="visit" aria-labelledby="visit-title">
+      <div class="wrap">
+        <div class="closing__card">
+          <p class="stamp stamp--leaf" aria-hidden="true">{{ section.settings.text }}</p>
+          <div>
+            <p class="kicker">{{ section.settings.text_2 }}</p>
+            <h2 id="visit-title">{{ section.settings.heading }}</h2>
+            <p>{{ section.settings.text_3 }}</p>
+            <div class="btn-row"><a class="btn" href="{{ section.settings.button_url | default: '/pages/pricing' }}">{{ section.settings.button | escape }}</a><a class="btn btn--ghost" href="{{ section.settings.button_2_url | default: '/pages/contact' }}">{{ section.settings.button_2 | escape }}</a></div>
+          </div>
+          <dl class="packet__back">
+            <dt>Stand hours</dt><dd>Friday to Sunday, 9 am to 6 pm</dd>
+            <dt>Honor box</dt><dd>Every day. Pay in the coffee can, or tap a card on the reader.</dd>
+            <dt>CSA pickup</dt><dd>Thursdays, 3 to 7 pm, at the barn</dd>
+            <dt>Address</dt><dd>E4410 County Road B, Viroqua, WI 54665</dd>
+            <dt>Tours</dt><dd>First Saturday of the month, June to September, 10 am</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Come down the lane.",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Honor box: always open"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Visit the farm stand"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Come down the lane."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "The stand is the red barn at the bottom of our lane, 4 miles south of Viroqua on County Road B. Look for the painted tomato on the mailbox. Park on the grass, not the lane: the tractor needs it."
+    },
+    {
+      "type": "text",
+      "id": "button",
+      "label": "Button",
+      "default": "See the shares"
+    },
+    {
+      "type": "url",
+      "id": "button_url",
+      "label": "Button: goes to",
+      "info": "Empty goes to /pages/pricing"
+    },
+    {
+      "type": "text",
+      "id": "button_2",
+      "label": "Button 2",
+      "default": "Ask about a tour"
+    },
+    {
+      "type": "url",
+      "id": "button_2_url",
+      "label": "Button 2: goes to",
+      "info": "Empty goes to /pages/contact"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Come down the lane.",
+      "category": "About the farm"
+    }
+  ]
+}
+{% endschema %}

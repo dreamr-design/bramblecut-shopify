@@ -1,0 +1,208 @@
+<footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <a class="logo" href="{{ routes.root_url }}" aria-label="{{ section.settings.logo_spoken_name | escape }}"><img src="{{ 'img-mark.svg' | asset_url }}" alt="" width="46" height="46"><span>{{ section.settings.logo | escape }}<small>{{ section.settings.logo_2 | escape }}</small></span></a>
+        <p>{{ section.settings.text }}</p>
+      </div>
+      <div>
+        <h2>{{ section.settings.heading }}</h2>
+        <ul><li><a href="{{ section.settings.link_url | default: '/' }}">{{ section.settings.link | escape }}</a></li><li><a href="{{ section.settings.link_2_url | default: '/pages/pricing' }}">{{ section.settings.link_2 | escape }}</a></li><li><a href="{{ section.settings.link_3_url | default: '/pages/about' }}">{{ section.settings.link_3 | escape }}</a></li><li><a href="{{ section.settings.link_4_url | default: '/pages/about#visit' }}">{{ section.settings.link_4 | escape }}</a></li><li><a href="{{ section.settings.link_5_url | default: '/blogs/news' }}">{{ section.settings.link_5 | escape }}</a></li><li><a href="{{ section.settings.link_6_url | default: '/pages/contact' }}">{{ section.settings.link_6 | escape }}</a></li></ul>
+      </div>
+      <div>
+        <h2>{{ section.settings.heading_2 }}</h2>
+        <ul><li>{{ section.settings.text_2 | escape }}</li><li>{{ section.settings.text_3 | escape }}</li><li>{{ section.settings.text_4 | escape }}</li></ul>
+      </div>
+      <div>
+        <h2>{{ section.settings.heading_3 }}</h2>
+        <ul><li><a href="{{ section.settings.link_7_url | default: 'mailto:support@dreamr.design' }}">{{ section.settings.link_7 | escape }}</a></li><li>{{ section.settings.text_5 | escape }}</li><li>{{ section.settings.text_6 | escape }}</li></ul>
+      </div>
+      <p class="copy"><span>© {{ 'now' | date: '%Y' }} {{ section.settings.text_7 | escape }}</span><span>{{ section.settings.text_8 | escape }}</span></p>
+      {% if settings.footer_credit %}<p class="theme-credit">Free theme by <a href="https://dreamr-design.github.io/dreamr-web" rel="noopener">Dreamr</a>. Built with <a href="https://chatsy.ai" rel="noopener">Chatsy AI chat</a> and <a href="https://slapform.com" rel="noopener">Slapform forms</a>.</p>{% endif %}
+    </div>
+  </footer>
+
+{% schema %}
+{
+  "name": "Footer",
+  "settings": [
+    {
+      "type": "text",
+      "id": "logo",
+      "label": "Logo",
+      "default": "Bramblecut"
+    },
+    {
+      "type": "text",
+      "id": "logo_2",
+      "label": "Logo 2",
+      "default": "Farm · Est. 2011"
+    },
+    {
+      "type": "text",
+      "id": "logo_spoken_name",
+      "label": "Logo spoken name",
+      "default": "Bramblecut Farm, home"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Certified organic vegetables from 22 acres of Driftless hillside near Viroqua, Wisconsin. Grown by five people, a lot of volunteers, and one very old tractor."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "The farm"
+    },
+    {
+      "type": "text",
+      "id": "link",
+      "label": "Link",
+      "default": "Home"
+    },
+    {
+      "type": "url",
+      "id": "link_url",
+      "label": "Link: goes to",
+      "info": "Empty goes to /"
+    },
+    {
+      "type": "text",
+      "id": "link_2",
+      "label": "Link 2",
+      "default": "Shares & pricing"
+    },
+    {
+      "type": "url",
+      "id": "link_2_url",
+      "label": "Link 2: goes to",
+      "info": "Empty goes to /pages/pricing"
+    },
+    {
+      "type": "text",
+      "id": "link_3",
+      "label": "Link 3",
+      "default": "About the farm"
+    },
+    {
+      "type": "url",
+      "id": "link_3_url",
+      "label": "Link 3: goes to",
+      "info": "Empty goes to /pages/about"
+    },
+    {
+      "type": "text",
+      "id": "link_4",
+      "label": "Link 4",
+      "default": "Visit the stand"
+    },
+    {
+      "type": "url",
+      "id": "link_4_url",
+      "label": "Link 4: goes to",
+      "info": "Empty goes to /pages/about#visit"
+    },
+    {
+      "type": "text",
+      "id": "link_5",
+      "label": "Link 5",
+      "default": "Farm notes"
+    },
+    {
+      "type": "url",
+      "id": "link_5_url",
+      "label": "Link 5: goes to",
+      "info": "Empty goes to /blogs/news"
+    },
+    {
+      "type": "text",
+      "id": "link_6",
+      "label": "Link 6",
+      "default": "Contact the farm"
+    },
+    {
+      "type": "url",
+      "id": "link_6_url",
+      "label": "Link 6: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "Farm stand"
+    },
+    {
+      "type": "text",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Fri to Sun, 9 am to 6 pm"
+    },
+    {
+      "type": "text",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "E4410 County Road B"
+    },
+    {
+      "type": "text",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "Viroqua, WI 54665"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "Write to us"
+    },
+    {
+      "type": "text",
+      "id": "link_7",
+      "label": "Link 7",
+      "default": "support@dreamr.design"
+    },
+    {
+      "type": "url",
+      "id": "link_7_url",
+      "label": "Link 7: goes to",
+      "info": "Empty goes to mailto:support@dreamr.design"
+    },
+    {
+      "type": "text",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "(608) 555-0147"
+    },
+    {
+      "type": "text",
+      "id": "text_6",
+      "label": "Text 6",
+      "default": "We answer after chores."
+    },
+    {
+      "type": "text",
+      "id": "text_7",
+      "label": "Text 7",
+      "default": "Bramblecut Farm. Grown in Vernon County, Wisconsin."
+    },
+    {
+      "type": "text",
+      "id": "text_8",
+      "label": "Text 8",
+      "default": "Certified organic since 2014"
+    }
+  ],
+  "enabled_on": {
+    "groups": [
+      "footer"
+    ]
+  },
+  "presets": [
+    {
+      "name": "Footer"
+    }
+  ]
+}
+{% endschema %}

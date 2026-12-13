@@ -1,0 +1,48 @@
+<section class="page-hero" aria-labelledby="page-title">
+      <div class="wrap">
+        <div>
+          <p class="kicker">{{ section.settings.text }}</p>
+          <h1 id="page-title">{{ section.settings.heading }}</h1>
+          <p class="lede">{{ section.settings.text_2 }}</p>
+        </div>
+        <p class="stamp stamp--round">{{ section.settings.text_3 }}</p>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Notes from the rows,...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Farm notes · Every Wednesday since 2013"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Notes from the rows, written after chores."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "The Wednesday note goes out the night before every pickup: what went into the ground, what came out of it, what to cook with the crate, and what the weather did to the peppers. These are the ones members asked us to keep."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Written<strong>Wed.</strong>packed Thurs."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Notes from the rows,...",
+      "category": "Farm notes"
+    }
+  ]
+}
+{% endschema %}

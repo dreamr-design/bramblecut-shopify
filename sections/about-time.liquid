@@ -1,0 +1,149 @@
+<section class="section" aria-labelledby="time-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker">{{ section.settings.text }}</p>
+            <h2 id="time-title">{{ section.settings.heading }}</h2>
+          </div>
+          <p>{{ section.settings.text_2 }}</p>
+        </div>
+        <ol class="stakes">
+          <li class="stake"><span class="stake__post">2011</span><div><h3>{{ section.settings.heading_2 }}</h3><p>{{ section.settings.text_3 }}</p></div></li>
+          <li class="stake"><span class="stake__post">2013</span><div><h3>{{ section.settings.heading_3 }}</h3><p>{{ section.settings.text_4 }}</p></div></li>
+          <li class="stake"><span class="stake__post">2014</span><div><h3>{{ section.settings.heading_4 }}</h3><p>{{ section.settings.text_5 }}</p></div></li>
+          <li class="stake"><span class="stake__post">2017</span><div><h3>{{ section.settings.heading_5 }}</h3><p>{{ section.settings.text_6 }}</p></div></li>
+          <li class="stake"><span class="stake__post">2019</span><div><h3>{{ section.settings.heading_6 }}</h3><p>{{ section.settings.text_7 }}</p></div></li>
+          <li class="stake"><span class="stake__post">2021</span><div><h3>{{ section.settings.heading_7 }}</h3><p>{{ section.settings.text_8 }}</p></div></li>
+          <li class="stake"><span class="stake__post">2024</span><div><h3>{{ section.settings.heading_8 }}</h3><p>{{ section.settings.text_9 }}</p></div></li>
+          <li class="stake"><span class="stake__post">2026</span><div><h3>{{ section.settings.heading_9 }}</h3><p>{{ section.settings.text_10 }}</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Fifteen seasons,...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Row markers"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Fifteen seasons, staked out"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Every year gets a stake at the end of the first row planted. These are the ones worth keeping."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "One borrowed acre"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Rent paid in vegetables. Sold from a tailgate in Viroqua."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "The first 24 members"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "Neighbors paid up front. The CSA crates start that June."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_4",
+      "label": "Heading 4",
+      "default": "Certified organic"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "Three years of records, one very thorough inspector."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_5",
+      "label": "Heading 5",
+      "default": "We buy the hollow"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_6",
+      "label": "Text 6",
+      "default": "22 acres, a creek, and a barn with half a roof."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_6",
+      "label": "Heading 6",
+      "default": "The stand goes up"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_7",
+      "label": "Text 7",
+      "default": "A red barn at the end of the lane, and the honor box beside it."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_7",
+      "label": "Heading 7",
+      "default": "First farm dinner"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_8",
+      "label": "Text 8",
+      "default": "Forty seats between the squash rows. It rained. Nobody left."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_8",
+      "label": "Heading 8",
+      "default": "Two high tunnels"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_9",
+      "label": "Text 9",
+      "default": "Tomatoes into October, and spinach in the dead of March."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_9",
+      "label": "Heading 9",
+      "default": "310 households"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_10",
+      "label": "Text 10",
+      "default": "Six pickup towns, twenty sliding-scale shares, zero empty weeks."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Fifteen seasons,...",
+      "category": "About the farm"
+    }
+  ]
+}
+{% endschema %}

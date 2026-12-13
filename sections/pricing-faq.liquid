@@ -1,0 +1,87 @@
+<section class="section" aria-labelledby="faq-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker">{{ section.settings.text }}</p>
+            <h2 id="faq-title">{{ section.settings.heading }}</h2>
+          </div>
+          <p>{{ section.settings.text_2 }}</p>
+        </div>
+        <div class="faq">
+          <details open><summary>What if I am away one week?</summary><p>{{ section.settings.text_3 }}</p></details>
+          <details><summary>Can I choose what goes in my crate?</summary><p>{{ section.settings.text_4 }}</p></details>
+          <details><summary>What happens if the weather ruins a crop?</summary><p>{{ section.settings.text_5 }}</p></details>
+          <details><summary>Where are the pickups?</summary><p>{{ section.settings.text_6 }}</p></details>
+          <details><summary>Is everything certified organic?</summary><p>{{ section.settings.text_7 }}</p></details>
+          <details><summary>Can two households split one share?</summary><p>{{ section.settings.text_8 }}</p></details>
+        </div>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Questions, answered",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Asked at the pickup table"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Questions, answered"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Something missing? Write to Juniper at <a href=\"mailto:support@dreamr.design\">support@dreamr.design</a>. She answers after chores."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Tell us by Monday. We skip that week and add its value to a later crate, or you can send a friend to pick it up in your name. Swaps per share are listed in the table above."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "Not the crate itself; that is the deal with a CSA. Every pickup has a swap bin, though: leave the beets, take the extra kale somebody else left."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "You share that risk with us, and the good years too. A wet June might mean fewer peas and more lettuce. In fourteen seasons we have never sent out an empty week."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_6",
+      "label": "Text 6",
+      "default": "Six spots every Thursday: the farm itself from 3 to 7 pm, the Viroqua food co-op, Westby, Coon Valley, and two porches in La Crosse. Exact addresses come with your welcome letter."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_7",
+      "label": "Text 7",
+      "default": "Every acre, since 2014. The eggs come from the Hendersons up the road, who are certified too. The orchard fruit comes from a neighbor in transition, and the weekly note says so."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_8",
+      "label": "Text 8",
+      "default": "Plenty do. A full share splits well between two small households. Put one name on the account, then trade weeks or halve the crate at pickup."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Questions, answered",
+      "category": "Shares and pricing"
+    }
+  ]
+}
+{% endschema %}

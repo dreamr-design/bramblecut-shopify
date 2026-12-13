@@ -1,0 +1,37 @@
+{
+  "wrapper": "main#main",
+  "sections": {
+    "page": {
+      "type": "pricing-page",
+      "settings": {}
+    },
+    "plans": {
+      "type": "pricing-plans",
+      "settings": {}
+    },
+    "compare": {
+      "type": "pricing-compare",
+      "settings": {}
+    },
+    "scale": {
+      "type": "pricing-scale",
+      "settings": {}
+    },
+    "faq": {
+      "type": "pricing-faq",
+      "settings": {}
+    },
+    "close": {
+      "type": "pricing-close",
+      "settings": {}
+    }
+  },
+  "order": [
+    "page",
+    "plans",
+    "compare",
+    "scale",
+    "faq",
+    "close"
+  ]
+}

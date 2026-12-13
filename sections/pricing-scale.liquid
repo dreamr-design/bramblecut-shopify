@@ -1,0 +1,80 @@
+<section class="section dark" aria-labelledby="scale-title">
+      <div class="wrap">
+        <p class="kicker">{{ section.settings.text }}</p>
+        <h2 id="scale-title">{{ section.settings.heading }}</h2>
+        <p class="lede">{{ section.settings.text_2 }}</p>
+        <div class="scale">
+          <div><h3>{{ section.settings.heading_2 }}</h3><p>{{ section.settings.text_3 }}</p></div>
+          <div><h3>{{ section.settings.heading_3 }}</h3><p>{{ section.settings.text_4 }}</p></div>
+          <div><h3>{{ section.settings.heading_4 }}</h3><p>{{ section.settings.text_5 }}</p></div>
+        </div>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Pay what fits your...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Nobody leaves without dinner"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Pay what fits your kitchen."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Good vegetables should not depend on a good paycheck. A slice of every season is set aside so the price never decides who eats from this farm."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "20 sliding shares"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Pay anywhere from $230 to $760 for a full share. No paperwork and no questions: pick your number on the sign-up form."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "SNAP at the stand"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "We take SNAP/EBT at the farm stand and match the first $20 of every visit with stand credit, all season long."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_4",
+      "label": "Heading 4",
+      "default": "Six work shares"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "Four hours in the field on a Tuesday or Wednesday morning, and a full share goes home with you every Thursday."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Pay what fits your...",
+      "category": "Shares and pricing"
+    }
+  ]
+}
+{% endschema %}

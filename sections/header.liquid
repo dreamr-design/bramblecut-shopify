@@ -1,0 +1,99 @@
+<a class="skip" href="{{ section.settings.link_url | default: '#main' }}">{{ section.settings.link | escape }}</a>
+  <p class="topbar">{{ section.settings.text }}</p>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="{{ routes.root_url }}" aria-label="{{ section.settings.logo_spoken_name | escape }}">
+        <img src="{{ 'img-mark.svg' | asset_url }}" alt="" width="46" height="46">
+        <span>{{ section.settings.logo | escape }}<small>{{ section.settings.logo_2 | escape }}</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span aria-hidden="true"></span>{{ section.settings.text_2 | escape }}</button>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <ul>
+          {% if section.settings.menu.links.size > 0 %}{% for link in section.settings.menu.links %}<li><a href="{{ link.url }}"{% if link.active %} aria-current="page"{% endif %}>{{ link.title | escape }}</a></li>{% endfor %}{% else %}<li><a href="{{ routes.root_url }}"{% if template.name == 'index' %} aria-current="page"{% endif %}>Home</a></li>
+          <li><a href="/pages/pricing"{% if template == 'page.pricing' %} aria-current="page"{% endif %}>Shares &amp; pricing</a></li>
+          <li><a href="/pages/about"{% if template == 'page.about' %} aria-current="page"{% endif %}>About the farm</a></li>
+          <li><a href="/blogs/news"{% if template.name == 'blog' %} aria-current="page"{% endif %}>Farm notes</a></li>
+          <li><a href="/pages/contact"{% if template == 'page.contact' %} aria-current="page"{% endif %}>Contact</a></li>{% endif %}<li class="shop-links">{% if shop.customer_accounts_enabled %}<a href="{{ routes.account_url }}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg><span class="shop-hidden">{{ 'shop.header.account' | t }}</span></a>{% endif %}<a href="{{ routes.cart_url }}"{% if template.name == 'cart' %} aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18v14H3zM8 8V6a4 4 0 0 1 8 0v2"/></svg><span class="shop-links__count" aria-hidden="true">{{ cart.item_count }}</span><span class="shop-hidden">{{ 'shop.header.cart' | t: count: cart.item_count }}</span></a></li>
+        </ul>
+        <a class="btn btn--sm" href="{{ section.settings.button_url | default: '/pages/pricing' }}">{{ section.settings.button | escape }}</a>
+      </nav>
+    </div>
+  </header>
+
+{% schema %}
+{
+  "name": "Header",
+  "settings": [
+    {
+      "type": "link_list",
+      "id": "menu",
+      "label": "Menu",
+      "default": "main-menu"
+    },
+    {
+      "type": "text",
+      "id": "link",
+      "label": "Link",
+      "default": "Skip to content"
+    },
+    {
+      "type": "url",
+      "id": "link_url",
+      "label": "Link: goes to",
+      "info": "Empty goes to #main"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Farm stand open <strong>Fri to Sun, 9 to 6</strong> on County Road B. The honor box never closes."
+    },
+    {
+      "type": "text",
+      "id": "logo",
+      "label": "Logo",
+      "default": "Bramblecut"
+    },
+    {
+      "type": "text",
+      "id": "logo_2",
+      "label": "Logo 2",
+      "default": "Farm · Est. 2011"
+    },
+    {
+      "type": "text",
+      "id": "logo_spoken_name",
+      "label": "Logo spoken name",
+      "default": "Bramblecut Farm, home"
+    },
+    {
+      "type": "text",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Menu"
+    },
+    {
+      "type": "text",
+      "id": "button",
+      "label": "Button",
+      "default": "Join the CSA"
+    },
+    {
+      "type": "url",
+      "id": "button_url",
+      "label": "Button: goes to",
+      "info": "Empty goes to /pages/pricing"
+    }
+  ],
+  "enabled_on": {
+    "groups": [
+      "header"
+    ]
+  },
+  "presets": [
+    {
+      "name": "Header"
+    }
+  ]
+}
+{% endschema %}

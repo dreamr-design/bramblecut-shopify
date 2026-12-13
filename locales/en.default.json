@@ -1,0 +1,65 @@
+{
+  "shop": {
+    "header": {
+      "account": "Account",
+      "cart": {
+        "one": "Cart, {{ count }} item",
+        "other": "Cart, {{ count }} items"
+      }
+    },
+    "continue": "Continue shopping",
+    "product": {
+      "add": "Add to cart",
+      "sold_out": "Sold out",
+      "quantity": "Quantity",
+      "regular_price": "Regular price",
+      "from": "From {{ price }}"
+    },
+    "collection": {
+      "empty": "No products here yet."
+    },
+    "collections": {
+      "title": "Collections"
+    },
+    "cart": {
+      "title": "Your cart",
+      "empty": "Your cart is empty.",
+      "remove": "Remove",
+      "note": "Order note",
+      "subtotal": "Subtotal",
+      "taxes": "Taxes and shipping are worked out at checkout.",
+      "checkout": "Check out",
+      "update": "Update cart"
+    },
+    "search": {
+      "title": "Search",
+      "label": "Search the store",
+      "submit": "Search",
+      "results": {
+        "one": "{{ count }} result for \"{{ terms }}\"",
+        "other": "{{ count }} results for \"{{ terms }}\""
+      }
+    },
+    "pager": {
+      "label": "Pages",
+      "previous": "Previous",
+      "next": "Next",
+      "position": "Page {{ current }} of {{ total }}"
+    },
+    "missing": {
+      "title": "Page not found",
+      "text": "There is nothing at this address. Search the store, or go back to the products."
+    },
+    "password": {
+      "label": "Store password",
+      "enter": "Enter"
+    },
+    "gift": {
+      "title": "A {{ value }} gift card for {{ shop }}",
+      "expired": "This gift card is no longer valid.",
+      "expires": "Valid until {{ date }}.",
+      "use": "Enter this code at checkout to spend your gift card.",
+      "wallet": "Add to Apple Wallet"
+    }
+  }
+}

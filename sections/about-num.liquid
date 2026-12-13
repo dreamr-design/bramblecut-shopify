@@ -1,0 +1,32 @@
+<section class="section--tight dark" aria-labelledby="num-title">
+      <div class="wrap">
+        <h2 id="num-title" class="sr-only">{{ section.settings.heading }}</h2>
+        <ul class="numbers">
+          <li><strong>22</strong><span>acres of Driftless hillside</span></li>
+          <li><strong>140</strong><span>varieties grown each year</span></li>
+          <li><strong>310</strong><span>member households</span></li>
+          <li><strong>6</strong><span>Thursday pickup towns</span></li>
+          <li><strong>0</strong><span>synthetic sprays, ever</span></li>
+        </ul>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "The farm in numbers",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "The farm in numbers"
+    }
+  ],
+  "presets": [
+    {
+      "name": "The farm in numbers",
+      "category": "About the farm"
+    }
+  ]
+}
+{% endschema %}

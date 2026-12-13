@@ -1,0 +1,17 @@
+<section class="shop" aria-labelledby="page-title">
+  <div class="wrap">
+    <div class="shop-head">
+      <h1 id="page-title">{{ page.title | escape }}</h1>
+    </div>
+    <div class="shop-text">{{ page.content }}</div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Page",
+  "settings": [],
+  "enabled_on": { "templates": ["page"] },
+  "presets": [{ "name": "Page" }]
+}
+{% endschema %}

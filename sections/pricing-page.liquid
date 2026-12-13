@@ -1,0 +1,48 @@
+<section class="page-hero" aria-labelledby="page-title">
+      <div class="wrap">
+        <div>
+          <p class="kicker">{{ section.settings.text }}</p>
+          <h1 id="page-title">{{ section.settings.heading }}</h1>
+          <p class="lede">{{ section.settings.text_2 }}</p>
+        </div>
+        <p class="stamp stamp--round">{{ section.settings.text_3 }}</p>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Pick a share size. We...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "The 2027 season · 20 Thursdays"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Pick a share size. We plant the rest."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Every share is paid before the season, so we can buy seed in January and plant for the exact number of kitchens we feed. Returning members pick first on February 1."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Season<strong>Jun 10</strong>to Oct. 21"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Pick a share size. We...",
+      "category": "Shares and pricing"
+    }
+  ]
+}
+{% endschema %}

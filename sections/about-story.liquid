@@ -1,0 +1,65 @@
+<section class="section band" aria-labelledby="story-title">
+      <div class="wrap story">
+        <div class="story__text">
+          <p class="kicker">{{ section.settings.text }}</p>
+          <h2 id="story-title">{{ section.settings.heading }}</h2>
+          <p>{{ section.settings.text_2 }}</p>
+          <p>{{ section.settings.text_3 }}</p>
+          <p>{{ section.settings.text_4 }}</p>
+        </div>
+        <blockquote class="pull">
+          <p>{{ section.settings.text_5 }}</p>
+          <footer>Mae Lindqvist, co-owner and grower</footer>
+        </blockquote>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "From a truck bed to a...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "How it started"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "From a truck bed to a hollow of our own"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Mae Lindqvist and Tomás Rivera met pulling weeds on someone else's farm. In 2011 a retired dairyman named Walt let them work one acre of his worst ground for the price of a weekly bag of vegetables. The soil was thin, the hill was steep, and the rocks came up faster than the carrots."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "They sold that first summer from the tailgate at the Viroqua market. Two years later, 24 neighbors paid up front for a season of crates, and the CSA was born out of a borrowed walk-in cooler and a very long spreadsheet."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "In 2017 the hollow down the road came up for sale: 22 acres of south-facing slope, a spring-fed creek, and a barn with half a roof. We bought it with a farm loan and a lot of member prepayments, and every crate since has come out of that ground."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "We plant for the people who paid in February. That is the whole business plan, and it has held for fifteen years."
+    }
+  ],
+  "presets": [
+    {
+      "name": "From a truck bed to a...",
+      "category": "About the farm"
+    }
+  ]
+}
+{% endschema %}

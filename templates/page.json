@@ -1,0 +1,12 @@
+{
+  "wrapper": "main#main",
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "settings": {}
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "wrapper": "main#main",
+  "sections": {
+    "hero": {
+      "type": "home-hero",
+      "settings": {}
+    },
+    "box": {
+      "type": "home-box",
+      "settings": {}
+    },
+    "cal": {
+      "type": "home-cal",
+      "settings": {}
+    },
+    "ways": {
+      "type": "home-ways",
+      "settings": {}
+    },
+    "dinners": {
+      "type": "home-dinners",
+      "settings": {}
+    },
+    "notes": {
+      "type": "home-notes",
+      "settings": {}
+    },
+    "list": {
+      "type": "home-list",
+      "settings": {}
+    }
+  },
+  "order": [
+    "hero",
+    "box",
+    "cal",
+    "ways",
+    "dinners",
+    "notes",
+    "list"
+  ]
+}

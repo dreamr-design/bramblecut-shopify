@@ -1,0 +1,110 @@
+<section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <div>
+          <p class="kicker">{{ section.settings.text }}</p>
+          <h1 id="hero-title">{{ section.settings.heading }}</h1>
+          <p class="lede">{{ section.settings.text_2 }}</p>
+          <div class="btn-row">
+            <a class="btn" href="{{ section.settings.button_url | default: '/pages/pricing' }}">{{ section.settings.button | escape }}</a>
+            <a class="btn btn--ghost" href="{{ section.settings.button_2_url | default: '#box' }}">{{ section.settings.button_2 | escape }}</a>
+          </div>
+          <ul class="hero__facts">
+            <li>310 member households</li>
+            <li>Pickups in six towns</li>
+            <li>Sliding scale shares</li>
+          </ul>
+        </div>
+        <div class="hero__art">
+          <div class="packet-wrap">
+            <article class="packet" aria-label="The farm share, drawn as a seed packet">
+              <div class="packet__top"><span class="reg" aria-hidden="true"></span><span>Bramblecut Farm · Lot 2027</span><span class="reg" aria-hidden="true"></span></div>
+              <div class="packet__art"><img src="{{ 'img-veg-tomato.svg' | asset_url }}" alt="Screenprinted heirloom tomato in red and green ink" width="240" height="240"></div>
+              <p class="packet__name">{{ section.settings.text_3 }}</p>
+              <p class="packet__variety">{{ section.settings.text_4 }}</p>
+              <dl class="packet__back">
+                <dt>Sow</dt><dd>Sign up by March 15</dd>
+                <dt>Harvest</dt><dd>Every Thursday, June 10 to October 21</dd>
+                <dt>Yield</dt><dd>20 crates, 6 to 12 items each</dd>
+                <dt>Grows best</dt><dd>In a kitchen, with company</dd>
+              </dl>
+              <div class="packet__ink" aria-hidden="true"><i></i><i></i><i></i></div>
+            </article>
+          </div>
+          <p class="stamp stamp--round">{{ section.settings.text_5 }}</p>
+        </div>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Twenty weeks of the...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Certified organic · Viroqua, Wisconsin"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Twenty weeks of the farm, <em>packed in a crate.</em>"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Bramblecut Farm grows 140 kinds of vegetables on 22 acres of Driftless hillside. Join the CSA and a crate of whatever came in that week lands at your pickup every Thursday, June to October."
+    },
+    {
+      "type": "text",
+      "id": "button",
+      "label": "Button",
+      "default": "Reserve a 2027 share"
+    },
+    {
+      "type": "url",
+      "id": "button_url",
+      "label": "Button: goes to",
+      "info": "Empty goes to /pages/pricing"
+    },
+    {
+      "type": "text",
+      "id": "button_2",
+      "label": "Button 2",
+      "default": "See this week's crate"
+    },
+    {
+      "type": "url",
+      "id": "button_2_url",
+      "label": "Button 2: goes to",
+      "info": "Empty goes to #box"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Farm Share"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "Mixed vegetable, open-pollinated, grown here"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "Packed<strong>Thurs.</strong>Week 17"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Twenty weeks of the...",
+      "category": "Home"
+    }
+  ]
+}
+{% endschema %}

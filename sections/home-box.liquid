@@ -1,0 +1,127 @@
+<section class="section band" id="box" aria-labelledby="box-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker">{{ section.settings.text }}</p>
+            <h2 id="box-title">{{ section.settings.heading }}</h2>
+          </div>
+          <p>{{ section.settings.text_2 }}</p>
+        </div>
+        <div class="crate-layout">
+          <div>
+            <div class="crate-controls">
+              <div class="toggle" role="group" aria-label="Share size" data-toggle="share">
+                <button type="button" data-value="half" aria-pressed="false">{{ section.settings.button | escape }}</button>
+                <button type="button" data-value="full" aria-pressed="true">{{ section.settings.button_2 | escape }}</button>
+              </div>
+              <p class="stamp stamp--leaf" aria-live="polite" data-share-half="Half: 7 items, about 9 lb" data-share-full="Full: 9 items, about 16 lb">{{ section.settings.text_3 }}</p>
+            </div>
+            <div class="crate">
+              <ul class="crate__grid">
+                <li class="cell"><img src="{{ 'img-veg-squash.svg' | asset_url }}" alt="Striped delicata squash" width="96" height="96"><span class="cell__tag"><span class="cell__name">Delicata squash</span><span class="cell__qty" data-share-half="2 squash" data-share-full="3 squash">3 squash</span></span></li>
+                <li class="cell"><img src="{{ 'img-veg-carrot.svg' | asset_url }}" alt="Carrot with its green tops" width="96" height="96"><span class="cell__tag"><span class="cell__name">Nantes carrots</span><span class="cell__qty" data-share-half="1 lb bunch" data-share-full="2 lb bunch">2 lb bunch</span></span></li>
+                <li class="cell"><img src="{{ 'img-veg-beet.svg' | asset_url }}" alt="Beet with two leaves" width="96" height="96"><span class="cell__tag"><span class="cell__name">Chioggia beets</span><span class="cell__qty" data-share-half="1 lb" data-share-full="2 lb">2 lb</span></span></li>
+                <li class="cell"><img src="{{ 'img-veg-kale.svg' | asset_url }}" alt="Two long lacinato kale leaves" width="96" height="96"><span class="cell__tag"><span class="cell__name">Lacinato kale</span><span class="cell__qty" data-share-half="1 bunch" data-share-full="2 bunches">2 bunches</span></span></li>
+                <li class="cell"><img src="{{ 'img-veg-tomato.svg' | asset_url }}" alt="Heirloom tomato" width="96" height="96"><span class="cell__tag"><span class="cell__name">Tunnel tomatoes, the last</span><span class="cell__qty" data-share-half="1 lb" data-share-full="2 lb">2 lb</span></span></li>
+                <li class="cell" data-share-out="half"><img src="{{ 'img-veg-pepper.svg' | asset_url }}" alt="Red bell pepper" width="96" height="96"><span class="cell__tag"><span class="cell__name">Carmen sweet peppers</span><span class="cell__qty">4 peppers</span></span><span class="stamp cell__out">Full share only</span></li>
+                <li class="cell"><img src="{{ 'img-veg-garlic.svg' | asset_url }}" alt="Head of garlic" width="96" height="96"><span class="cell__tag"><span class="cell__name">German White garlic</span><span class="cell__qty" data-share-half="2 heads" data-share-full="3 heads">3 heads</span></span></li>
+                <li class="cell"><img src="{{ 'img-veg-radish.svg' | asset_url }}" alt="Round radish with leaves" width="96" height="96"><span class="cell__tag"><span class="cell__name">Fall radishes</span><span class="cell__qty">1 bunch</span></span></li>
+                <li class="cell" data-share-out="half"><img src="{{ 'img-veg-potato.svg' | asset_url }}" alt="Red-skinned potato" width="96" height="96"><span class="cell__tag"><span class="cell__name">Red Norland potatoes</span><span class="cell__qty">3 lb</span></span><span class="stamp cell__out">Full share only</span></li>
+              </ul>
+              <p class="crate__end" aria-hidden="true">{{ section.settings.text_4 }}</p>
+            </div>
+          </div>
+          <aside class="note" aria-labelledby="note-title">
+            <h3 id="note-title">{{ section.settings.heading_2 }}</h3>
+            <p>{{ section.settings.text_5 }}</p>
+            <p>{{ section.settings.text_6 }}</p>
+            <ul>
+              <li>Delicata keeps two weeks on the counter. No fridge.</li>
+              <li>Twist the beet greens off tonight and cook them like chard.</li>
+              <li>Recipe card in the crate: roasted delicata rings with hot honey.</li>
+            </ul>
+            <p class="sig">{{ section.settings.text_7 }}</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "What's in the crate...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Week 17 · Thursday, October 1"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "What's in the crate this week"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Every Wednesday we walk the rows and decide. This is what we packed for tomorrow's pickups. Flip between share sizes to see what each one takes home."
+    },
+    {
+      "type": "text",
+      "id": "button",
+      "label": "Button",
+      "default": "Half share"
+    },
+    {
+      "type": "text",
+      "id": "button_2",
+      "label": "Button 2",
+      "default": "Full share"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Full: 9 items, about 16 lb"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "Bramblecut Farm · Viroqua Wis · Wk 17"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "From the wash shed"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "Frost came down the hollow Thursday night and took the last field peppers and all the basil. The high tunnel bought us one more week of tomatoes, so eat them on toast while you can."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_6",
+      "label": "Text 6",
+      "default": "From here the crate gets heavier and earthier. A frost turns kale starch to sugar, so this is the sweetest bunch of the year."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_7",
+      "label": "Text 7",
+      "default": "Mae, with dirt under the nails"
+    }
+  ],
+  "presets": [
+    {
+      "name": "What's in the crate...",
+      "category": "Home"
+    }
+  ]
+}
+{% endschema %}

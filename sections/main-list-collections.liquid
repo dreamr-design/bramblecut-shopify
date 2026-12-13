@@ -1,0 +1,37 @@
+{%- paginate collections by 24 -%}
+  <section class="shop" aria-labelledby="collections-title">
+    <div class="wrap">
+      <div class="shop-head">
+        <h1 id="collections-title">{{ 'shop.collections.title' | t }}</h1>
+      </div>
+
+      <ul class="shop-grid">
+        {%- for collection in collections -%}
+          {%- assign image = collection.featured_image -%}
+          <li>
+            <article class="shop-card">
+              <a class="shop-card__link" href="{{ collection.url }}">
+                {%- if image -%}
+                  {{ image | image_url: width: 800 | image_tag: loading: 'lazy', widths: '300, 500, 800', sizes: '(min-width: 56rem) 22rem, 50vw', class: 'shop-card__image' }}
+                {%- else -%}
+                  {{ 'collection-1' | placeholder_svg_tag: 'shop-card__image' }}
+                {%- endif -%}
+                <h2 class="shop-card__name">{{ collection.title | escape }}</h2>
+              </a>
+            </article>
+          </li>
+        {%- endfor -%}
+      </ul>
+      {% render 'pager', paginate: paginate %}
+    </div>
+  </section>
+{%- endpaginate -%}
+
+{% schema %}
+{
+  "name": "Collection list",
+  "settings": [],
+  "enabled_on": { "templates": ["list-collections"] },
+  "presets": [{ "name": "Collection list" }]
+}
+{% endschema %}

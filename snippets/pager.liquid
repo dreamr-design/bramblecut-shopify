@@ -1,0 +1,15 @@
+{%- doc -%}
+  The previous and next links of a paginated list, nothing on a list of one page
+  @param {paginate} paginate - The paginate object of the surrounding tag
+{%- enddoc -%}
+{%- if paginate.pages > 1 -%}
+  <nav class="shop-pager" aria-label="{{ 'shop.pager.label' | t }}">
+    {%- if paginate.previous -%}
+      <a href="{{ paginate.previous.url }}" rel="prev">{{ 'shop.pager.previous' | t }}</a>
+    {%- endif -%}
+    <span>{{ 'shop.pager.position' | t: current: paginate.current_page, total: paginate.pages }}</span>
+    {%- if paginate.next -%}
+      <a href="{{ paginate.next.url }}" rel="next">{{ 'shop.pager.next' | t }}</a>
+    {%- endif -%}
+  </nav>
+{%- endif -%}

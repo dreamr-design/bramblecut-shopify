@@ -1,0 +1,247 @@
+<section class="section band" aria-labelledby="plans-title">
+      <div class="wrap">
+        <h2 id="plans-title" class="sr-only">{{ section.settings.heading }}</h2>
+        <div class="bill">
+          <div class="toggle" role="group" aria-label="How to pay" data-toggle="pay">
+            <button type="button" data-value="full" aria-pressed="true">{{ section.settings.button | escape }}</button>
+            <button type="button" data-value="four" aria-pressed="false">{{ section.settings.button_2 | escape }}</button>
+          </div>
+          <p>{{ section.settings.text }}</p>
+        </div>
+        <div class="plans">
+          <div class="packet-wrap">
+            <article class="packet" aria-labelledby="p1">
+              <div class="packet__top"><span>Lot 01</span><span class="reg" aria-hidden="true"></span></div>
+              <h3 class="packet__name" id="p1">{{ section.settings.heading_2 }}</h3>
+              <p class="plan__for">{{ section.settings.text_2 }}</p>
+              <p class="plan__price"><span data-pay-full="$250" data-pay-four="$65.50">$250</span> <small data-pay-full="a season" data-pay-four="x 4 payments">a season</small></p>
+              <p class="plan__per" data-pay-full="Loads $275 of stand credit" data-pay-four="$262 total, February to May">{{ section.settings.text_3 }}</p>
+              <div class="fill" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <ul class="plan__list">
+                <li>$275 to spend at the stand, June to October</li>
+                <li>Use it any week, or all at once for canning</li>
+                <li>10% off pickles and preserves</li>
+                <li>No pickup day to remember</li>
+              </ul>
+              <a class="btn btn--ghost btn--block" href="{{ section.settings.button_3_url | default: '/pages/contact' }}">{{ section.settings.button_3 | escape }}</a>
+            </article>
+          </div>
+          <div class="packet-wrap">
+            <article class="packet" aria-labelledby="p2">
+              <div class="packet__top"><span>Lot 02</span><span class="reg" aria-hidden="true"></span></div>
+              <h3 class="packet__name" id="p2">{{ section.settings.heading_3 }}</h3>
+              <p class="plan__for">{{ section.settings.text_4 }}</p>
+              <p class="plan__price"><span data-pay-full="$460" data-pay-four="$118">$460</span> <small data-pay-full="a season" data-pay-four="x 4 payments">a season</small></p>
+              <p class="plan__per" data-pay-full="About $23 a crate" data-pay-four="$472 total, February to May">{{ section.settings.text_5 }}</p>
+              <div class="fill" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div>
+              <ul class="plan__list">
+                <li>20 weekly crates, 6 to 8 items each</li>
+                <li>Farmer's note and a recipe card</li>
+                <li>Two vacation swaps</li>
+                <li>Pickup in any of six towns</li>
+              </ul>
+              <a class="btn btn--block" href="{{ section.settings.button_4_url | default: '/pages/contact' }}">{{ section.settings.button_4 | escape }}</a>
+            </article>
+          </div>
+          <div class="packet-wrap plan--featured">
+            <p class="stamp stamp--round" aria-hidden="true">{{ section.settings.text_6 }}</p>
+            <article class="packet" aria-labelledby="p3">
+              <div class="packet__top"><span>Lot 03 · Most picked</span><span class="reg" aria-hidden="true"></span></div>
+              <h3 class="packet__name" id="p3">{{ section.settings.heading_4 }}</h3>
+              <p class="plan__for">{{ section.settings.text_7 }}</p>
+              <p class="plan__price"><span data-pay-full="$760" data-pay-four="$193">$760</span> <small data-pay-full="a season" data-pay-four="x 4 payments">a season</small></p>
+              <p class="plan__per" data-pay-full="About $38 a crate" data-pay-four="$772 total, February to May">{{ section.settings.text_8 }}</p>
+              <div class="fill" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+              <ul class="plan__list">
+                <li>20 weekly crates, 9 to 12 items each</li>
+                <li>Pick-your-own strawberries and flowers</li>
+                <li>Three vacation swaps</li>
+                <li>10% off everything at the farm stand</li>
+              </ul>
+              <a class="btn btn--block" href="{{ section.settings.button_5_url | default: '/pages/contact' }}">{{ section.settings.button_5 | escape }}</a>
+            </article>
+          </div>
+          <div class="packet-wrap">
+            <article class="packet" aria-labelledby="p4">
+              <div class="packet__top"><span>Lot 04</span><span class="reg" aria-hidden="true"></span></div>
+              <h3 class="packet__name" id="p4">{{ section.settings.heading_5 }}</h3>
+              <p class="plan__for">{{ section.settings.text_9 }}</p>
+              <p class="plan__price"><span data-pay-full="$1,140" data-pay-four="$288">$1,140</span> <small data-pay-full="a season" data-pay-four="x 4 payments">a season</small></p>
+              <p class="plan__per" data-pay-full="Eggs and two dinner seats included" data-pay-four="$1,152 total, February to May">{{ section.settings.text_10 }}</p>
+              <div class="fill" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+              <ul class="plan__list">
+                <li>Everything in the Full Share</li>
+                <li>A dozen pastured eggs every week</li>
+                <li>Orchard fruit from August on</li>
+                <li>Two seats at a farm dinner</li>
+              </ul>
+              <a class="btn btn--leaf btn--block" href="{{ section.settings.button_6_url | default: '/pages/contact' }}">{{ section.settings.button_6 | escape }}</a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Shares for 2027",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Shares for 2027"
+    },
+    {
+      "type": "text",
+      "id": "button",
+      "label": "Button",
+      "default": "Pay in full"
+    },
+    {
+      "type": "text",
+      "id": "button_2",
+      "label": "Button 2",
+      "default": "Pay in 4"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Pay in 4 splits the price over February, March, April and May, plus $3 a payment for the paperwork."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "Stand Card"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "For folks who would rather choose at the stand."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Loads $275 of stand credit"
+    },
+    {
+      "type": "text",
+      "id": "button_3",
+      "label": "Button 3",
+      "default": "Get a Stand Card"
+    },
+    {
+      "type": "url",
+      "id": "button_3_url",
+      "label": "Button 3: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "Half Share"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "One or two eaters, or a cook who travels."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "About $23 a crate"
+    },
+    {
+      "type": "text",
+      "id": "button_4",
+      "label": "Button 4",
+      "default": "Reserve a half share"
+    },
+    {
+      "type": "url",
+      "id": "button_4_url",
+      "label": "Button 4: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_6",
+      "label": "Text 6",
+      "default": "Most<strong>Picked</strong>since 2013"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_4",
+      "label": "Heading 4",
+      "default": "Full Share"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_7",
+      "label": "Text 7",
+      "default": "Three or four eaters, or two who really cook."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_8",
+      "label": "Text 8",
+      "default": "About $38 a crate"
+    },
+    {
+      "type": "text",
+      "id": "button_5",
+      "label": "Button 5",
+      "default": "Reserve a full share"
+    },
+    {
+      "type": "url",
+      "id": "button_5_url",
+      "label": "Button 5: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_5",
+      "label": "Heading 5",
+      "default": "Kitchen Share"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_9",
+      "label": "Text 9",
+      "default": "A household that cooks every single night."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_10",
+      "label": "Text 10",
+      "default": "Eggs and two dinner seats included"
+    },
+    {
+      "type": "text",
+      "id": "button_6",
+      "label": "Button 6",
+      "default": "Reserve a kitchen share"
+    },
+    {
+      "type": "url",
+      "id": "button_6_url",
+      "label": "Button 6: goes to",
+      "info": "Empty goes to /pages/contact"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Shares for 2027",
+      "category": "Shares and pricing"
+    }
+  ]
+}
+{% endschema %}

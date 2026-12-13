@@ -1,0 +1,64 @@
+{%- assign current = product.selected_or_first_available_variant -%}
+<section class="shop" aria-labelledby="product-title">
+  <div class="wrap">
+    <div class="shop-product">
+      <div class="shop-product__media">
+        {%- for media in product.media -%}
+          {%- if media.media_type == 'image' -%}
+            {{ media | image_url: width: 1400 | image_tag: widths: '400, 700, 1000, 1400', sizes: '(min-width: 56rem) 36rem, 100vw', class: 'shop-product__image' }}
+          {%- else -%}
+            {{ media | media_tag }}
+          {%- endif -%}
+        {%- else -%}
+          {{ 'product-1' | placeholder_svg_tag: 'shop-product__image' }}
+        {%- endfor -%}
+      </div>
+
+      <div class="shop-product__buy">
+        <h1 id="product-title">{{ product.title | escape }}</h1>
+        <p class="shop-price">
+          {{ current.price | money }}
+          {%- if current.compare_at_price > current.price %} <span class="shop-hidden">{{ 'shop.product.regular_price' | t }}</span> <s>{{ current.compare_at_price | money }}</s>{% endif -%}
+        </p>
+
+        {%- form 'product', product, class: 'shop-form' -%}
+          {{ form.errors | default_errors }}
+          {%- if product.has_only_default_variant -%}
+            <input type="hidden" name="id" value="{{ current.id }}">
+          {%- else -%}
+            <div class="shop-field">
+              <label for="product-variant">{{ product.options | join: ' / ' | escape }}</label>
+              <select id="product-variant" name="id">
+                {%- for variant in product.variants -%}
+                  <option value="{{ variant.id }}"{% if variant == current %} selected{% endif %}{% unless variant.available %} disabled{% endunless %}>
+                    {{- variant.title | escape }}, {{ variant.price | money }}
+                    {%- unless variant.available %} ({{ 'shop.product.sold_out' | t }}){% endunless -%}
+                  </option>
+                {%- endfor -%}
+              </select>
+            </div>
+          {%- endif -%}
+          <div class="shop-field shop-field--short">
+            <label for="product-quantity">{{ 'shop.product.quantity' | t }}</label>
+            <input id="product-quantity" type="number" name="quantity" min="1" value="1">
+          </div>
+          <button class="btn" type="submit" name="add"{% unless product.available %} disabled{% endunless %}>
+            {%- if product.available %}{{ 'shop.product.add' | t }}{% else %}{{ 'shop.product.sold_out' | t }}{% endif -%}
+          </button>
+          {{ form | payment_button }}
+        {%- endform -%}
+
+        <div class="shop-text">{{ product.description }}</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Product",
+  "settings": [],
+  "enabled_on": { "templates": ["product"] },
+  "presets": [{ "name": "Product" }]
+}
+{% endschema %}

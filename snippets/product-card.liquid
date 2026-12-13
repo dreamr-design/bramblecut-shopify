@@ -1,0 +1,25 @@
+{%- doc -%}
+  One product in a grid: its picture, name and price, linked to its page
+  @param {product} product - The product
+{%- enddoc -%}
+<article class="shop-card">
+  <a class="shop-card__link" href="{{ product.url }}">
+    {%- if product.featured_image -%}
+      {{ product.featured_image | image_url: width: 800 | image_tag: loading: 'lazy', widths: '300, 500, 800', sizes: '(min-width: 56rem) 22rem, 50vw', class: 'shop-card__image' }}
+    {%- else -%}
+      {{ 'product-1' | placeholder_svg_tag: 'shop-card__image' }}
+    {%- endif -%}
+    <h2 class="shop-card__name">{{ product.title | escape }}</h2>
+  </a>
+  <p class="shop-price">
+    {%- assign price = product.price | money -%}
+    {%- if product.available == false -%}
+      {{ 'shop.product.sold_out' | t }}
+    {%- elsif product.price_varies -%}
+      {{ 'shop.product.from' | t: price: price }}
+    {%- else -%}
+      {{ price }}
+      {%- if product.compare_at_price > product.price %} <span class="shop-hidden">{{ 'shop.product.regular_price' | t }}</span> <s>{{ product.compare_at_price | money }}</s>{% endif -%}
+    {%- endif -%}
+  </p>
+</article>

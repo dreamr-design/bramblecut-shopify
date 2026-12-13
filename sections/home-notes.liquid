@@ -1,0 +1,75 @@
+<section class="section" aria-labelledby="notes-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker">{{ section.settings.text }}</p>
+            <h2 id="notes-title">{{ section.settings.heading }}</h2>
+          </div>
+          <p>{{ section.settings.text_2 }}</p>
+        </div>
+        <div class="tags">
+          <figure class="tag">
+            <blockquote><p>{{ section.settings.text_3 }}</p></blockquote>
+            <figcaption><strong>Priya N.</strong>Full share since 2018 · La Crosse pickup</figcaption>
+          </figure>
+          <figure class="tag">
+            <blockquote><p>{{ section.settings.text_4 }}</p></blockquote>
+            <figcaption><strong>The Oyelaran family</strong>Kitchen share since 2016 · Viroqua pickup</figcaption>
+          </figure>
+          <figure class="tag">
+            <blockquote><p>{{ section.settings.text_5 }}</p></blockquote>
+            <figcaption><strong>Dana and Luis R.</strong>Half share since 2022 · Westby pickup</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Members, in their own...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Notes from the pickup line"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Members, in their own words"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Nine out of ten members sign up again. We asked a few of them why, and they wrote it on the back of a crate tag."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "I did not know I liked kohlrabi. I did not know what kohlrabi was. Eight years in, I plan my whole week around Thursday."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "The week the hail came, Mae wrote to us before we had even heard about it. That is what sharing the risk looks like. We have never missed a season."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "My kids fight over who gets to carry the crate to the car. The radishes never survive the drive home."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Members, in their own...",
+      "category": "Home"
+    }
+  ]
+}
+{% endschema %}

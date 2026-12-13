@@ -1,0 +1,39 @@
+[
+  {
+    "name": "theme_info",
+    "theme_name": "Bramblecut",
+    "theme_version": "1.0.0",
+    "theme_author": "Dreamr",
+    "theme_documentation_url": "https://github.com/dreamr-design/farm-csa-shopify",
+    "theme_support_email": "support@dreamr.design"
+  },
+  {
+    "name": "Services",
+    "settings": [
+      {
+        "type": "text",
+        "id": "chatsy_agent_id",
+        "label": "Chatsy agent ID",
+        "info": "Chatsy agent id. Create a free AI chat agent at [chatsy.ai](https://chatsy.ai), paste its id here, and a chat button appears on every page. Leave empty for no chat button."
+      },
+      {
+        "type": "text",
+        "id": "slapform_form_id",
+        "label": "Slapform form ID",
+        "info": "Slapform form id. Create a free form at [slapform.com](https://slapform.com) and paste its id here; every form on the site then delivers to your inbox with spam protection."
+      }
+    ]
+  },
+  {
+    "name": "Footer credit",
+    "settings": [
+      {
+        "type": "checkbox",
+        "id": "footer_credit",
+        "label": "Show the credit",
+        "default": true,
+        "info": "The \"Free theme by Dreamr\" line in the footer. Removing it needs a credit-removal license: [dreamr-design.github.io/dreamr-web/license](https://dreamr-design.github.io/dreamr-web/license)."
+      }
+    ]
+  }
+]

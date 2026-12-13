@@ -1,0 +1,12 @@
+{
+  "wrapper": "main#main",
+  "sections": {
+    "page": {
+      "type": "blog-post-page",
+      "settings": {}
+    }
+  },
+  "order": [
+    "page"
+  ]
+}

@@ -1,0 +1,168 @@
+<section class="section band" aria-labelledby="ways-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker">{{ section.settings.text }}</p>
+            <h2 id="ways-title">{{ section.settings.heading }}</h2>
+          </div>
+          <p>{{ section.settings.text_2 }}</p>
+        </div>
+        <div class="ways">
+          <div class="packet-wrap">
+            <article class="packet">
+              <div class="packet__top"><span>Lot 01</span><span class="reg" aria-hidden="true"></span></div>
+              <div class="packet__art"><img src="{{ 'img-veg-carrot.svg' | asset_url }}" alt="Screenprinted carrot" width="200" height="200"></div>
+              <h3 class="packet__name">{{ section.settings.heading_2 }}</h3>
+              <p class="packet__variety">{{ section.settings.text_3 }}</p>
+              <p>{{ section.settings.text_4 }}</p>
+              <dl class="packet__back"><dt>Pickup</dt><dd>Thursdays 3 to 7 pm, six towns</dd><dt>From</dt><dd>$460 a season</dd></dl>
+              <a class="btn btn--block" href="{{ section.settings.button_url | default: '/pages/pricing' }}">{{ section.settings.button | escape }}</a>
+            </article>
+          </div>
+          <div class="packet-wrap">
+            <article class="packet">
+              <div class="packet__top"><span>Lot 02</span><span class="reg" aria-hidden="true"></span></div>
+              <div class="packet__art"><img src="{{ 'img-veg-radish.svg' | asset_url }}" alt="Screenprinted radish" width="200" height="200"></div>
+              <h3 class="packet__name">{{ section.settings.heading_3 }}</h3>
+              <p class="packet__variety">{{ section.settings.text_5 }}</p>
+              <p>{{ section.settings.text_6 }}</p>
+              <dl class="packet__back"><dt>Open</dt><dd>Fri to Sun, 9 am to 6 pm</dd><dt>Honor box</dt><dd>Always. Pay in the coffee can.</dd></dl>
+              <a class="btn btn--block btn--ghost" href="{{ section.settings.button_2_url | default: '/pages/about#visit' }}">{{ section.settings.button_2 | escape }}</a>
+            </article>
+          </div>
+          <div class="packet-wrap">
+            <article class="packet">
+              <div class="packet__top"><span>Lot 03</span><span class="reg" aria-hidden="true"></span></div>
+              <div class="packet__art"><img src="{{ 'img-veg-squash.svg' | asset_url }}" alt="Screenprinted delicata squash" width="200" height="200"></div>
+              <h3 class="packet__name">{{ section.settings.heading_4 }}</h3>
+              <p class="packet__variety">{{ section.settings.text_7 }}</p>
+              <p>{{ section.settings.text_8 }}</p>
+              <dl class="packet__back"><dt>Seats</dt><dd>40 per dinner</dd><dt>Tickets</dt><dd>$95, cider and wine included</dd></dl>
+              <a class="btn btn--block btn--leaf" href="{{ section.settings.button_3_url | default: '#dinners' }}">{{ section.settings.button_3 | escape }}</a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Eat from the farm...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Three ways in"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Eat from the farm your way"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Commit to the season, stop by when you are passing, or come sit at the long table. Each one keeps the same 22 acres going."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "The CSA Share"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Twenty Thursdays, half or full"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "Pay before the season starts, and we plant for you. A crate every week from June to October, with a farmer's note and a recipe card tucked in."
+    },
+    {
+      "type": "text",
+      "id": "button",
+      "label": "Button",
+      "default": "Compare shares"
+    },
+    {
+      "type": "url",
+      "id": "button_url",
+      "label": "Button: goes to",
+      "info": "Empty goes to /pages/pricing"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "The Farm Stand"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "Red barn, bottom of the lane"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_6",
+      "label": "Text 6",
+      "default": "Everything that did not fit in the crates, eggs from the Hendersons up the road, and Mae's garlic pickles. Cash, card, or SNAP/EBT."
+    },
+    {
+      "type": "text",
+      "id": "button_2",
+      "label": "Button 2",
+      "default": "Find the stand"
+    },
+    {
+      "type": "url",
+      "id": "button_2_url",
+      "label": "Button 2: goes to",
+      "info": "Empty goes to /pages/about#visit"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_4",
+      "label": "Heading 4",
+      "default": "Farm Dinners"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_7",
+      "label": "Text 7",
+      "default": "One long table in the field"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_8",
+      "label": "Text 8",
+      "default": "Four Saturdays a year, Dev cooks what came out of the ground that morning for forty people at a table set between the squash rows."
+    },
+    {
+      "type": "text",
+      "id": "button_3",
+      "label": "Button 3",
+      "default": "See the dates"
+    },
+    {
+      "type": "url",
+      "id": "button_3_url",
+      "label": "Button 3: goes to",
+      "info": "Empty goes to #dinners"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Eat from the farm...",
+      "category": "Home"
+    }
+  ]
+}
+{% endschema %}

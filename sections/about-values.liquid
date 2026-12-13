@@ -1,0 +1,97 @@
+<section class="section band" aria-labelledby="values-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker">{{ section.settings.text }}</p>
+            <h2 id="values-title">{{ section.settings.heading }}</h2>
+          </div>
+          <p>{{ section.settings.text_2 }}</p>
+        </div>
+        <div class="values">
+          <div class="value"><h3>{{ section.settings.heading_2 }}</h3><p>{{ section.settings.text_3 }}</p></div>
+          <div class="value"><h3>{{ section.settings.heading_3 }}</h3><p>{{ section.settings.text_4 }}</p></div>
+          <div class="value"><h3>{{ section.settings.heading_4 }}</h3><p>{{ section.settings.text_5 }}</p></div>
+          <div class="value"><h3>{{ section.settings.heading_5 }}</h3><p>{{ section.settings.text_6 }}</p></div>
+        </div>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "How we farm, on the...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Growing instructions"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "How we farm, on the back of the packet"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Four rules we wrote on the barn door the week we bought the hollow. They still decide most things."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "Feed the soil, not the plant"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Cover crops on every bed over winter, compost from our own piles, and rotations planned four years ahead."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "Nothing sprayed we would not eat"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "Certified organic since 2014. When a bug wins a crop, we lose it and write about it in the note."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_4",
+      "label": "Heading 4",
+      "default": "Share the risk and the good years"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "Members pay up front and carry the weather with us. In a bumper year, the crates get heavier."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_5",
+      "label": "Heading 5",
+      "default": "Nobody leaves without dinner"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_6",
+      "label": "Text 6",
+      "default": "Sliding-scale shares, SNAP at the stand, and work shares mean the price never decides who eats."
+    }
+  ],
+  "presets": [
+    {
+      "name": "How we farm, on the...",
+      "category": "About the farm"
+    }
+  ]
+}
+{% endschema %}

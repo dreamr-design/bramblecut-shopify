@@ -1,0 +1,19 @@
+<section class="shop" aria-labelledby="missing-title">
+  <div class="wrap">
+    <div class="shop-head">
+      <h1 id="missing-title">{{ 'shop.missing.title' | t }}</h1>
+      <p>{{ 'shop.missing.text' | t }}</p>
+      {% render 'search-form' %}
+      <p><a class="btn" href="{{ routes.all_products_collection_url }}">{{ 'shop.continue' | t }}</a></p>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Page not found",
+  "settings": [],
+  "enabled_on": { "templates": ["404"] },
+  "presets": [{ "name": "Page not found" }]
+}
+{% endschema %}

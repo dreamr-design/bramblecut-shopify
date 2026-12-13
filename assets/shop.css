@@ -1,0 +1,81 @@
+/* The store pages Shopify adds: products, collections, the cart and search, on the theme's own type and colors */
+:root {
+  --shop-line: color-mix(in srgb, currentColor 25%, transparent);
+  --shop-gap: clamp(1.25rem, 3vw, 2.5rem);
+}
+
+/* Shopify wraps the header in a box of its own, which takes no space here so a sticky header still sticks */
+.shopify-section-group-header-group { display: contents; }
+
+/* The header's account and cart drawings; the doubled class holds them to one size against any theme's nav links */
+.shop-links.shop-links { display: inline-flex; flex: none; align-items: center; width: auto; margin: 0 -.35rem; padding: 0; border: 0; background: none; }
+.shop-links.shop-links.shop-links a { position: relative; display: grid; flex: none; place-items: center; width: 1.5rem; height: 1.5rem; min-height: 0; margin: 0; padding: 0; border: 0; background: none; line-height: 1; letter-spacing: 0; }
+/* A theme may draw its focus ring as a shadow, so a focused link keeps it */
+.shop-links.shop-links.shop-links a:not(:focus-visible) { box-shadow: none; }
+.shop-links.shop-links.shop-links a:is(:hover, :focus-visible, [aria-current]) { color: inherit; opacity: .75; }
+.shop-links.shop-links.shop-links a::before, .shop-links.shop-links.shop-links a::after { content: none; }
+.shop-links.shop-links svg { display: block; width: 1.35rem; height: 1.35rem; fill: none; stroke: currentColor; stroke-width: 1.75; }
+/* The number in the middle of the bag, which is 14 of the drawing's 24 tall and sits at its foot */
+.shop-links__count { position: absolute; left: 0; right: 0; top: calc(50% + .17rem); translate: 0 -50%; text-align: center; font: 700 .65rem/1 system-ui, sans-serif; }
+/* Below this width the links sit in the menu the toggle opens, where a finger needs room */
+@media (max-width: 47.99rem) {
+  .shop-links.shop-links { margin: 0 -.65rem; }
+  .shop-links.shop-links.shop-links a { width: 2.75rem; height: 2.75rem; }
+}
+
+/* An image sized by its file alone: any rule of the theme's wins, as if the attributes were not there */
+:where(img[data-natural]) { width: auto; height: auto; }
+
+.shop-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.shop { padding-block: clamp(2.5rem, 7vw, 6rem); }
+.shop-head { display: grid; justify-items: start; gap: 1rem; margin-bottom: var(--shop-gap); }
+.shop-head > * { margin: 0; }
+.shop-text { max-width: 68ch; }
+.shop-price { font-weight: 700; }
+.shop-price s { font-weight: 400; opacity: .7; }
+.shop-count { font-variant-numeric: tabular-nums; }
+.shop-count::before { content: "("; }
+.shop-count::after { content: ")"; }
+.shop-code { padding: 1rem 1.5rem; border: 1px dashed currentColor; font-size: 1.5rem; letter-spacing: .1em; }
+
+.shop-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: var(--shop-gap); margin: 0; padding: 0; list-style: none; }
+.shop-card { display: grid; align-content: start; gap: .5rem; }
+.shop-card > * { margin: 0; }
+.shop-card__link { color: inherit; text-decoration: none; }
+.shop-card__link:hover .shop-card__name { text-decoration: underline; }
+.shop-card__image { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; border: 1px solid var(--shop-line); }
+.shop-card__name { margin: .75rem 0 0; font-size: 1.25rem; line-height: 1.25; }
+
+.shop-product { display: grid; gap: var(--shop-gap); align-items: start; }
+.shop-product__media { display: grid; gap: 1rem; }
+.shop-product__image { display: block; width: 100%; height: auto; border: 1px solid var(--shop-line); }
+.shop-product__buy > .shop-price { font-size: 1.35rem; }
+
+.shop-form { display: grid; justify-items: start; gap: 1.25rem; max-width: 26rem; margin-block: 1.5rem; }
+.shop-form .btn, .shop-form .shopify-payment-button { width: 100%; }
+.shop .btn[disabled] { opacity: .5; cursor: not-allowed; }
+.shop-field { display: grid; gap: .4rem; width: 100%; }
+.shop-field--short { max-width: 7rem; }
+.shop label { font-weight: 700; }
+.shop input:not([type="hidden"]), .shop select, .shop textarea { width: 100%; min-height: 2.9rem; padding: .6rem .8rem; border: 1px solid currentColor; border-radius: 0; background: transparent; color: inherit; font: inherit; }
+.shop option { color: #000; background: #fff; }
+.shop-plain { padding: .6rem 0; border: 0; background: none; color: inherit; font: inherit; text-decoration: underline; cursor: pointer; }
+.shop-search { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .5rem .75rem; width: min(100%, 32rem); }
+.shop-search label { grid-column: 1 / -1; }
+
+.shop-cart { display: grid; gap: var(--shop-gap); align-items: start; }
+.shop-cart__lines { display: grid; margin: 0; padding: 0; list-style: none; }
+.shop-line { display: grid; grid-template-columns: 5rem minmax(0, 1fr) auto; gap: 1rem; padding-block: 1.25rem; border-top: 1px solid var(--shop-line); }
+.shop-line__image { width: 100%; height: auto; }
+.shop-line__body { display: grid; grid-column: 2; justify-items: start; gap: .5rem; }
+.shop-line__body > *, .shop-line > .shop-price { margin: 0; }
+.shop-line__name { font-size: 1.15rem; line-height: 1.3; }
+.shop-cart__total { display: grid; justify-items: start; gap: 1rem; padding: 1.5rem; border: 1px solid var(--shop-line); }
+.shop-cart__total > * { margin: 0; }
+
+.shop-pager { display: flex; flex-wrap: wrap; gap: 1.5rem; margin-top: var(--shop-gap); }
+
+@media (min-width: 56rem) {
+  .shop-product { grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); }
+  .shop-cart { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); }
+}

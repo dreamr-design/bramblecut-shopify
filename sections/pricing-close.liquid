@@ -1,0 +1,66 @@
+<section class="section band closing" aria-labelledby="close-title">
+      <div class="wrap">
+        <div class="closing__card">
+          <p class="stamp" aria-hidden="true">{{ section.settings.text }}</p>
+          <div>
+            <p class="kicker">{{ section.settings.text_2 }}</p>
+            <h2 id="close-title">{{ section.settings.heading }}</h2>
+            <p>{{ section.settings.text_3 }}</p>
+          </div>
+          <form class="signup" data-slapform-success="You're on the list. Watch your inbox on February 1." action="{% if settings.slapform_form_id != blank %}https://api.slapform.com/{{ settings.slapform_form_id | escape }}{% endif %}" method="POST" data-slapform>
+<input class="slap-honey" type="text" name="slap_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <label for="email">Your email</label>
+            <div class="signup__row">
+              <input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+              <button class="btn" type="submit">{{ section.settings.button | escape }}</button>
+            </div>
+            <p class="signup__msg" role="status"></p>
+          </form>
+        </div>
+      </div>
+      <img class="closing__hills" src="{{ 'img-hills.svg' | asset_url }}" alt="Screenprint of the farm's hills at sunrise, with the red barn and striped crop rows" width="1440" height="320">
+    </section>
+
+{% schema %}
+{
+  "name": "Hold a crate for 2027.",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Opens Feb. 1"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Before the seed order"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Hold a crate for 2027."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Leave your email and we will write once, the morning sign-ups open. Returning members pick first, and most years we are full by March."
+    },
+    {
+      "type": "text",
+      "id": "button",
+      "label": "Button",
+      "default": "Save my spot"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Hold a crate for 2027.",
+      "category": "Shares and pricing"
+    }
+  ]
+}
+{% endschema %}

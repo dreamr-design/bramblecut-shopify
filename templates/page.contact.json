@@ -1,0 +1,17 @@
+{
+  "wrapper": "main#main",
+  "sections": {
+    "page": {
+      "type": "contact-page",
+      "settings": {}
+    },
+    "reach": {
+      "type": "contact-reach",
+      "settings": {}
+    }
+  },
+  "order": [
+    "page",
+    "reach"
+  ]
+}

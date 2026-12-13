@@ -1,0 +1,62 @@
+<article class="post" aria-labelledby="page-title">
+      <div class="page-hero">
+        <div class="wrap">
+          <div>
+            <p class="kicker">{{ section.settings.text }}</p>
+            <h1 id="page-title">{{ article.title | escape }}</h1>
+            <p class="lede">{{ article.excerpt_or_content | strip_html | truncate: 200 | escape }}</p>
+            <p class="post-meta"><span>Written after chores</span><span class="post-date">{{ article.published_at | date: '%B %-d, %Y' }}</span></p>
+          </div>
+          <p class="stamp stamp--round">{{ section.settings.text_2 }}</p>
+        </div>
+      </div>
+
+      <div class="wrap post-wrap">
+        <figure class="post-lead">
+          <img src="{{ 'img-hills.svg' | asset_url }}" alt="Screenprint of the Bramblecut hollow at sunrise: the red barn, a silo, and the striped rows of the south slope" width="1440" height="320">
+        </figure>
+
+        <div class="post-body">
+          {{ article.content }}
+        </div>
+
+        <p class="post-back">{{ section.settings.text_3 }}</p>
+      </div>
+    </article>
+
+{% schema %}
+{
+  "name": "A farm note",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Farm notes · From the rows at Bramblecut"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Written<strong>Wed.</strong>packed Thurs."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "<a href=\"/blogs/news\">&larr; All farm notes</a>"
+    }
+  ],
+  "enabled_on": {
+    "templates": [
+      "article"
+    ]
+  },
+  "presets": [
+    {
+      "name": "A farm note",
+      "category": "A farm note"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,111 @@
+<section class="section dark dinners" id="dinners" aria-labelledby="dinner-title">
+      <div class="wrap">
+        <div>
+          <p class="kicker">{{ section.settings.text }}</p>
+          <h2 id="dinner-title">{{ section.settings.heading }}</h2>
+          <p class="lede">{{ section.settings.text_2 }}</p>
+          <p>{{ section.settings.text_3 }}</p>
+          <a class="btn" href="{{ section.settings.button_url | default: '#list' }}">{{ section.settings.button | escape }}</a>
+        </div>
+        <div class="tickets">
+          <article class="ticket ticket--sold">
+            <p class="ticket__date"><span>Aug</span><strong>22</strong><span>2026</span></p>
+            <div class="ticket__body"><h3>{{ section.settings.heading_2 }}</h3><p>{{ section.settings.text_4 }}</p></div>
+          </article>
+          <article class="ticket">
+            <p class="ticket__date"><span>Oct</span><strong>10</strong><span>2026</span></p>
+            <div class="ticket__body"><h3>{{ section.settings.heading_3 }}</h3><p>{{ section.settings.text_5 }}</p></div>
+          </article>
+          <article class="ticket">
+            <p class="ticket__date"><span>Jun</span><strong>19</strong><span>2027</span></p>
+            <div class="ticket__body"><h3>{{ section.settings.heading_4 }}</h3><p>{{ section.settings.text_6 }}</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Dinner is served...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Supper in the squash field"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Dinner is served <em>between the rows.</em>"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Forty seats, one table, lanterns strung from the tunnel frame. Dev Anand plans a five-course menu around a single crop at its peak, and a farmer stands up between courses to tell you where it grew."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Dinners start at 5:30 with a field walk. Bring a sweater; the hollow cools off fast once the sun drops behind the ridge."
+    },
+    {
+      "type": "text",
+      "id": "button",
+      "label": "Button",
+      "default": "Get on the dinner list"
+    },
+    {
+      "type": "url",
+      "id": "button_url",
+      "label": "Button: goes to",
+      "info": "Empty goes to #list"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "The Tomato Supper"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "Twelve heirlooms, five courses. Sold out in four days."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "The Harvest Supper"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "Squash, smoke and cider pressed that afternoon. 6 of 40 seats left, $95."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_4",
+      "label": "Heading 4",
+      "default": "The Strawberry Supper"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_6",
+      "label": "Text 6",
+      "default": "Opens the 2027 season. Tickets go on sale February 1."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Dinner is served...",
+      "category": "Home"
+    }
+  ]
+}
+{% endschema %}

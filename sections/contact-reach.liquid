@@ -1,0 +1,138 @@
+<section class="section band closing" aria-labelledby="reach-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker">{{ section.settings.text }}</p>
+            <h2 id="reach-title">{{ section.settings.heading }}</h2>
+          </div>
+          <p>{{ section.settings.text_2 }}</p>
+        </div>
+        <div class="contact">
+          <div class="packet-wrap">
+            <form class="packet contact-form" aria-labelledby="write-title" data-slapform-success="Got it. Your letter is in the crate, and we will write back after chores." action="{% if settings.slapform_form_id != blank %}https://api.slapform.com/{{ settings.slapform_form_id | escape }}{% endif %}" method="POST" data-slapform>
+<input class="slap-honey" type="text" name="slap_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+              <div class="packet__top"><span>Lot 00 · Letters</span><span class="reg" aria-hidden="true"></span></div>
+              <h3 class="packet__name" id="write-title">{{ section.settings.heading_2 }}</h3>
+              <p class="packet__variety">{{ section.settings.text_3 }}</p>
+              <label for="contact-name">Your name</label>
+              <input id="contact-name" name="name" type="text" autocomplete="name" required>
+              <label for="contact-email">Your email</label>
+              <input id="contact-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+              <label for="contact-message">Your message</label>
+              <textarea id="contact-message" name="message" rows="6" required placeholder="Which share fits two people who cook every night?"></textarea>
+              <button class="btn" type="submit">{{ section.settings.button | escape }}</button>
+              <p class="signup__msg" role="status"></p>
+            </form>
+          </div>
+          <div class="contact__side">
+            <div class="tag">
+              <h3>{{ section.settings.heading_3 }}</h3>
+              <dl class="packet__back">
+                <dt>Address</dt><dd>E4410 County Road B, Viroqua, WI 54665. Look for the painted tomato on the mailbox.</dd>
+                <dt>Stand hours</dt><dd>Friday to Sunday, 9 am to 6 pm</dd>
+                <dt>Honor box</dt><dd>Every day. Pay in the coffee can, or tap a card on the reader.</dd>
+                <dt>Phone</dt><dd>(608) 555-0147</dd>
+                <dt>Email</dt><dd><a href="{{ section.settings.link_url | default: 'mailto:support@dreamr.design' }}">{{ section.settings.link | escape }}</a></dd>
+              </dl>
+            </div>
+            <div class="note">
+              <h3>{{ section.settings.heading_4 }}</h3>
+              <p>{{ section.settings.text_4 }}</p>
+              <ul>
+                <li>Bring last week's crate back, rinsed if you can.</li>
+                <li>Running late? Call the shed and we will leave yours in the cooler overnight.</li>
+                <li>Away for a week? Tell us by Monday and we donate your crate to the Viroqua pantry.</li>
+              </ul>
+              <p class="sig">{{ section.settings.text_5 }}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <img class="closing__hills" src="{{ 'img-hills.svg' | asset_url }}" alt="Screenprint of the farm's hills at sunrise, with the red barn and striped crop rows" width="1440" height="320">
+    </section>
+
+{% schema %}
+{
+  "name": "Write, call, or come...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Three ways in"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Write, call, or come down the lane"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "The form lands in the same inbox as our email. The phone rings in the packing shed, so let it ring a while, or leave a message and we will call back at lunch."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "Write to the farm"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Sow one question. Harvest a reply within a day."
+    },
+    {
+      "type": "text",
+      "id": "button",
+      "label": "Button",
+      "default": "Send the letter"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "The farm stand"
+    },
+    {
+      "type": "text",
+      "id": "link",
+      "label": "Link",
+      "default": "support@dreamr.design"
+    },
+    {
+      "type": "url",
+      "id": "link_url",
+      "label": "Link: goes to",
+      "info": "Empty goes to mailto:support@dreamr.design"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_4",
+      "label": "Heading 4",
+      "default": "Thursday is pickup day"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "Crates are packed by noon and waiting in the barn cooler from 3 to 7 pm. Town members pick up at the same hours in all six towns."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "Juniper, CSA and farm stand"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Write, call, or come...",
+      "category": "Write to the farm"
+    }
+  ]
+}
+{% endschema %}
