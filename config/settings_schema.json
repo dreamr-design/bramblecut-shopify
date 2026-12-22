@@ -5,7 +5,7 @@
     "theme_version": "0.1.0",
     "theme_author": "Dreamr",
     "theme_documentation_url": "https://github.com/dreamr-design/bramblecut-shopify",
-    "theme_support_email": "support@dreamr.design"
+    "theme_support_email": "support@dreamrdesign.com"
   },
   {
     "name": "Services",
@@ -32,7 +32,7 @@
         "id": "footer_credit",
         "label": "Show the credit",
         "default": true,
-        "info": "The \"Free theme by Dreamr\" line in the footer. Removing it needs a credit-removal license: [dreamr-design.github.io/dreamr-web/license](https://dreamr-design.github.io/dreamr-web/license)."
+        "info": "The \"Free theme by Dreamr\" line in the footer. Removing it needs a credit-removal license: [dreamrdesign.com/license](https://dreamrdesign.com/license)."
       }
     ]
   }
